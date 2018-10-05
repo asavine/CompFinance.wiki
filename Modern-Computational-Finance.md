@@ -1,4 +1,4 @@
-This is the professional implementation in C++ of the book Modern Computational Finance: AAD and Parallel Simulations. The code is freely available. Any person who purchased a copy of the book is authorized to use, modify and distribute the code for any application, as long as the credits remain on the top of the files.
+This is the professional implementation in C++ of the book [Modern Computational Finance: AAD and Parallel Simulations](amazon.com/gp/product/1119539455). The code is freely available to anyone. Any person who purchased a copy of the book is authorized to use, modify and distribute the code for any application, as long as the credits remain on the top of the files.
 
 In this repository, readers will find:
     
