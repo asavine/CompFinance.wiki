@@ -1,4 +1,6 @@
-This is the professional implementation in C++ of the book [Modern Computational Finance: AAD and Parallel Simulations](http://www.amazon.com/gp/product/1119539455). The code is freely available to anyone. Any person who purchased a copy of the book is authorized to use, modify and distribute the code for any application, as long as the credits remain on the top of the files.
+Modern Computation Finance: Companion Code by Antoine Savine
+
+This is the professional implementation in C++ of the book [Modern Computational Finance: AAD and Parallel Simulations](http://www.amazon.com/gp/product/1119539455) by Antoine Savine. The code is freely available to anyone. Any person who purchased a copy of the book is authorized to use, modify and distribute the code for any application, as long as the credits remain on the top of the files.
 
 In this repository, readers will find:
     
