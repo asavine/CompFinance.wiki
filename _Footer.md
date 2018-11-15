@@ -1,1 +1,1 @@
-[Modern Computational Finance: AAD and Parallel Simulations, Wiley, November 20th 2018](https://www.amazon.com/gp/product/1119539455)
+[Modern Computational Finance: AAD and Parallel Simulations by Antoine Savine, Wiley, November 20th 2018](https://www.amazon.com/gp/product/1119539455)
